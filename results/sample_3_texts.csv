@@ -1,0 +1,4 @@
+category,filename,sentences,words,baseline_avg_sentence_len,syllables_per_word_rule,syllables_per_word_cmu,cmu_coverage_pct,flesch_rule,label_rule,flesch_cmu,label_cmu
+children,story_11.txt,1624,27280,16.8,1.303,1.284,98.27,79.55,Fairly Easy,81.15,Easy
+news,news_1_earn_test_15063.txt,35,808,23.09,1.755,1.741,96.16,34.93,Difficult,36.09,Difficult
+academic,academic_text_1.txt,5,134,26.8,1.993,1.97,92.54,11.06,Very Difficult,12.96,Very Difficult

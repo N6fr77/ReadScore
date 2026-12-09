@@ -1,0 +1,4 @@
+method,correct_pairs,total_pairs,accuracy_pct
+Baseline (Avg Sentence Length),64,75,85.33
+Flesch (Rule-Based),75,75,100.0
+Flesch (CMUdict),75,75,100.0

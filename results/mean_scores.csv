@@ -1,0 +1,4 @@
+category,baseline_avg_sentence_len,flesch_rule,flesch_cmu
+children,15.75,80.58,82.71
+news,19.39,53.16,53.36
+academic,23.45,20.52,21.83

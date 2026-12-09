@@ -1,0 +1,9 @@
+owner,text_type,topic_category,topic_description,corpus,source_url,selection_method
+Abdullah Saeed,news_article,earn,Company earnings,NLTK Reuters-21578 ApteMod,https://www.nltk.org/book/ch02.html,Longest unused document in category selected reproducibly by script
+Abdullah Saeed,news_article,acq,Acquisitions,NLTK Reuters-21578 ApteMod,https://www.nltk.org/book/ch02.html,Longest unused document in category selected reproducibly by script
+Abdullah Saeed,news_article,crude,Crude oil,NLTK Reuters-21578 ApteMod,https://www.nltk.org/book/ch02.html,Longest unused document in category selected reproducibly by script
+Abdullah Saeed,news_article,grain,Grains and agriculture,NLTK Reuters-21578 ApteMod,https://www.nltk.org/book/ch02.html,Longest unused document in category selected reproducibly by script
+Abdullah Saeed,news_article,trade,International trade,NLTK Reuters-21578 ApteMod,https://www.nltk.org/book/ch02.html,Longest unused document in category selected reproducibly by script
+Abdullah Saeed,news_article,coffee,Coffee market,NLTK Reuters-21578 ApteMod,https://www.nltk.org/book/ch02.html,Longest unused document in category selected reproducibly by script
+Abdullah Saeed,news_article,cocoa,Cocoa market,NLTK Reuters-21578 ApteMod,https://www.nltk.org/book/ch02.html,Longest unused document in category selected reproducibly by script
+Abdullah Saeed,news_article,copper,Copper market,NLTK Reuters-21578 ApteMod,https://www.nltk.org/book/ch02.html,Longest unused document in category selected reproducibly by script
